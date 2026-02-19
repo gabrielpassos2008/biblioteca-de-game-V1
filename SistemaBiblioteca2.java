@@ -18,6 +18,7 @@ public class SistemaBiblioteca2 {
         String email;
         String senha;
         pararloop = false;
+        // CONTA PARA ENTRAR miguel@gmail.com SENHA: 1234567
 
         // Usuários previamente cadastrados:
         biblio.cadastrarUsuario("Miguel Braga", "Braga01", 2007, "51989079430", "miguel@gmail.com", "1234567"); // ADM
